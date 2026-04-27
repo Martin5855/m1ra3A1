@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 3 JS</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <Header>
+        <h2>formulario 3 JS Nombre, Curso y Nota Promedio</h2>
+    </Header>
+    <nav>
+        <a href="index.html" class=" btn btn-secondary">Regresar</a>
+    </nav>
+    <main class="container-fluid">
+        <!--
+        Solicitar nombre, curso y cinco notas y con ello:
+    • Calcular el promedio
+    • Mostrar el nombre del curso, nombre de la persona y el
+    promedio obtenido en un cuadro de alerta
+        -->
+        <div class="row   mt-3">
+            <div class="col-4 offset-4">
+                <form class="border-3">
+                    
+                    <label for="" class="form-label">Nombre:</label>
+                    <input type="text" name="baseNombre" id="baseNombre" class="form-control mb-3">
+                    <label for="nombreCurso" class="form-label">Curso:</label>
+                    <input type="nombre" name="nombreCurso" id="nombreCurso" class="form-control">
+                    <label for="notaPromedio1" class="form-label">Nota 1</label>
+                    <input type="text" name="notaPromedio"  id="notaPromedio1" class="form-control mb-3" >
+                    <label for="notaPromedio2" class="form-label">Nota 2</label>
+                    <input type="text" name="notaPromedio2" id="notaPromedio2" class="form-control mb-3">
+                    <label for="notaPromedio3" class="form-label">Nota 3</label>
+                    <input type="text" name="notaPromedio3" id="notaPromedio3" class="form-control mb-3">
+                    <label for="notaPromedio4" class="form-label">Nota 4</label>
+                    <input type="text" name="notaPromedio4" id="notaPromedio4" class="form-control mb-3">
+                    <label for="notaPromedio5" class="form-label">Nota 5</label>
+                    <input type="text" name="notaPromedio5" id="notaPromedio5" class="form-control mb-3">
+                    <button type="submit" name="btnPromedio" id="btnPromedio" class="form-control btn btn-secondary">Promedio</button>
+                </form>
+                <p id="parrafoInformacion" class="bg-warning  mt-4"></p>
+                
+
+            </div>
+        </div>
+    </main>
+
+
+
+
+
+
+
+    <script src="js/formulario3.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    
+</body>
+</html>
